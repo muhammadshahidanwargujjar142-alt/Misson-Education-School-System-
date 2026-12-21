@@ -1,1 +1,24 @@
+{
+  "expo": {
+    "name": "Misson Education School System",
+    "slug": "misson-education-school-system",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "missonedu",
+    "android": {
+      "package": "com.missonedu.schoolsystem",
+      "adaptiveIcon": {
+        "backgroundColor": "#4f46e5"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
 
